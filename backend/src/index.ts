@@ -135,6 +135,8 @@ function canAccessStudentResource(req: AuthenticatedRequest, targetStudentId: st
 
 app.use(attachAuth);
 
+
+
 app.get('/api/health', (req, res) => {
   res.json({
     status: 'ok',
