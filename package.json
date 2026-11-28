@@ -1,0 +1,17 @@
+{
+  "name": "interviewpilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Powered Talk-to-Practise Mock Interview Platform & Placement-Cell Batch Readiness Suite",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "start": "npm --prefix backend run start",
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
